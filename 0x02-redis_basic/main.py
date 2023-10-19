@@ -2,6 +2,7 @@
 """
 Main file
 """
+import utils.session
 import redis
 
 Cache = __import__('exercise').Cache
