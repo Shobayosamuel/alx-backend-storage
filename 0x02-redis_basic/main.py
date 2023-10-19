@@ -2,8 +2,11 @@
 """
 Main file
 """
+import utils.http_session
+import utils.session
 import redis
 
+import utils.transport
 Cache = __import__('exercise').Cache
 
 cache = Cache()
